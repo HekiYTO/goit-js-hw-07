@@ -1,0 +1,31 @@
+.widget {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+    flex-direction: column;
+}
+
+.change-color {
+    font-size: 16px;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    background-color: #4E75FF;
+    padding: 8px 16px;
+}
+
+.change-color:hover {
+    background-color: #6C8CFF;
+}
+
+.sas {
+    font-family: Montserrat;
+    font-weight: 400;
+    font-style: Regular;
+    font-size: 16px;
+    line-height: 24px;
+    letter-spacing: 4%;
+    padding-bottom: 16px;
+}

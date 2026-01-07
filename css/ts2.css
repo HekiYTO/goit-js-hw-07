@@ -1,0 +1,21 @@
+.gallery-img {
+    width: 360px;
+    height: 300px;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    padding-bottom: 24px;
+}
+
+.gallery {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    align-items: center;
+    max-width: 60vw;
+    margin: 0 auto;
+}
+
