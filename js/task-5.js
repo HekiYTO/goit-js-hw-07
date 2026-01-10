@@ -6,10 +6,8 @@ function getRandomHexColor() {
 
 const changeColorBtn = document.querySelector('.change-color');
 const colorSpan = document.querySelector('.color');
-const cbgText = document.querySelector('.sas')
 
 changeColorBtn.addEventListener('click', () => {
-  cbgText.classList.add("white-color");
   const randomColor = getRandomHexColor();
   document.body.style.backgroundColor = randomColor;
   colorSpan.textContent = randomColor;

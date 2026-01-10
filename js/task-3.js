@@ -2,9 +2,8 @@ const greetings = document.getElementById('name-output')
 const inputis = document.getElementById('name-input')
 
 function change() {
-
-greetings.textContent = `${inputis.value}`
-
+  const trimmedValue = inputis.value.trim();
+  greetings.textContent = trimmedValue || 'Anonymous';
 }
 
 inputis.addEventListener('input', change)
